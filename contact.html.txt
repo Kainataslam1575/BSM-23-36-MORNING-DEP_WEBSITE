@@ -1,0 +1,43 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<title>Contact</title>
+</head>
+<body>
+
+<h1>Contact Form</h1>
+
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="faculty.html">Faculty</a> |
+<a href="labs.html">Labs</a> |
+<a href="contact.html">Contact</a>
+
+<form>
+
+Name: <input type="text" name="name"><br><br>
+Email: <input type="text" name="email"><br><br>
+Phone: <input type="text" name="phone"><br><br>
+
+Program:
+<select name="program">
+<option>BS (Mathematics)</option>
+</select><br><br>
+
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender" checked> Female<br><br>
+
+Interests:
+<input type="checkbox" checked> Mathematics<br><br>
+
+Message:<br>
+<textarea rows="4" cols="30"></textarea><br><br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</form>
+
+</body>
+</html>

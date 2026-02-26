@@ -1,0 +1,27 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<title>CASPAM - Home</title>
+</head>
+<body>
+
+<h2>Bahauddin Zakariya University, Multan</h2>
+<h1>CASPAM (Center for Advanced Studies in Pure and Applied Mathematics)</h1>
+<h3>Program: BS (Mathematics)</h3>
+
+<hr>
+
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="faculty.html">Faculty</a> |
+<a href="labs.html">Labs</a> |
+<a href="contact.html">Contact</a>
+
+<h2>Student Information</h2>
+<p><b>Name:</b> Kainat Aslam</p>
+<p><b>Roll No:</b> BsM-23-36 (Morning)</p>
+<p><b>Gender:</b> Female</p>
+<p><b>Interest:</b> Mathematics</p>
+
+</body>
+</html>

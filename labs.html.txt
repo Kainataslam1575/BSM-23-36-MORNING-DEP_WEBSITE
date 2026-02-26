@@ -1,0 +1,31 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<title>Labs</title>
+</head>
+<body>
+
+<h1>Mathematics Labs</h1>
+
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="faculty.html">Faculty</a> |
+<a href="labs.html">Labs</a> |
+<a href="contact.html">Contact</a>
+
+<h2>Computer Lab</h2>
+<ul>
+<li>Computers</li>
+<li>Mathematical Software</li>
+<li>Internet Facility</li>
+</ul>
+
+<h2>Research Lab</h2>
+<ol>
+<li>Research Journals</li>
+<li>White Boards</li>
+<li>Discussion Area</li>
+</ol>
+
+</body>
+</html>

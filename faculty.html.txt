@@ -1,0 +1,50 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN">
+<html>
+<head>
+<title>Faculty</title>
+</head>
+<body>
+
+<h1>Faculty Members</h1>
+
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="faculty.html">Faculty</a> |
+<a href="labs.html">Labs</a> |
+<a href="contact.html">Contact</a>
+
+<table border="1" width="100%">
+<tr>
+<th>Name</th>
+<th>Designation</th>
+<th>Qualification</th>
+<th>Email</th>
+<th>Office Hours</th>
+</tr>
+
+<tr>
+<td rowspan="2">Dr. Ahmad</td>
+<td>Professor</td>
+<td>PhD Mathematics</td>
+<td>ahmad@bzu.edu.pk</td>
+<td>9-11 AM</td>
+</tr>
+
+<tr>
+<td>Head of Department</td>
+<td colspan="2">PhD Pure Mathematics</td>
+<td>2-4 PM</td>
+</tr>
+
+<tr>
+<td>Ms. Fatima</td>
+<td>Lecturer</td>
+<td>MPhil Mathematics</td>
+<td>fatima@bzu.edu.pk</td>
+<td>10-12 AM</td>
+</tr>
+
+</table>
+
+</body>
+</html>

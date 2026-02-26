@@ -1,0 +1,7 @@
+home.png
+about.png
+faculty.png
+labs.png
+contact.png
+lab1.jpg
+lab2.jpg
